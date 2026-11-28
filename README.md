@@ -4,7 +4,7 @@ An unofficial Android port of **Shadow of the Colossus**, with USA and PAL suppo
 
 **Current release: V16 · Preview**
 
-> This project is not affiliated with or endorsed by Sony or Team Ico. You must supply your own supported PS2 game dump. No game ISO or BIOS is included.
+> This project is not affiliated with or endorsed by Sony or Team Ico. You must supply your own supported PS2 game dump. No game ISO is included.
 
 ## Download
 

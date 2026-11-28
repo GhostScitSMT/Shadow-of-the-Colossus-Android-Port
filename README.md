@@ -1,102 +1,136 @@
-# Shadow of the Colossus — Handheld Edition
+# Colossus Recomp(AKA SOTC Handheld Edition) — Android
 
-An unofficial Android port of the PlayStation 2 game, adapted for handhelds and phones by **GhostScitSMT**. Play with a physical controller or customizable touch controls, choose original PlayStation or Switch-style button prompts, and adjust the display for your device.
+An unofficial Android port of **Shadow of the Colossus**, with USA and PAL support, customizable controls, touch controls, local trophies, and optional USA HD textures.
 
+**Current release: V16 · Preview**
+
+> This project is not affiliated with or endorsed by Sony or Team Ico. You must supply your own supported PS2 game dump. No game ISO or BIOS is included.
+
+## Download
+
+Download **Colossus-Recomp-V16.apk** from the [Releases page](https://github.com/GhostScitSMT/Shadow-of-the-Colossus-Android-Port/releases).
 
 ## Requirements
 
-- A 64-bit ARM Android device running **Android 9 or newer** with **OpenGL ES 3.0** support.
-- Your own uncompressed **USA** copy of *Shadow of the Colossus* in `.iso` format. The supported disc ID is **SCUS-97472**.
-- About **6 GB of free storage** for the initial import.
+- Android 9 or newer.
+- A compatible 64-bit ARM Android device.
+- Your own supported PS2 game dump:
+  - **USA:** SCUS-97472
+  - **PAL:** SCES-53326, version 1.00
+- Enough free storage for the APK, imported game data, and extracted texture pack.
 
-## Download and install
+Development testing has primarily used the AYN Thor. Performance and compatibility vary by device.
 
-1. Open the repository’s **Releases** tab and download the APK from the preview release assets.
-2. Open the APK on your Android device. If Android asks, allow installations from the browser or file manager you used to open it.
-3. Launch **Shadow Driver Preview**, open the **Play** tab, and tap **Choose USA ISO**.
-4. Select your `.iso` file. If it’s inside a ZIP or 7z archive, extract it first.
-5. Keep the app open until the launcher shows **Ready to play**, then tap **Play**.
+## Getting started
 
-## Controls
+1. Install the APK.
+2. Open **Colossus Recomp**.
+3. Open **Manage game data** and choose **Import USA ISO** or **Import PAL ISO**.
+4. Select your matching game dump and wait for import to finish.
+5. Select the imported region and press **Play**.
 
-- **Physical controller.** Open **Controls** in the launcher to choose Classic, Responsive, or Modern controls. Use **Calibrate buttons** if the face buttons are mapped incorrectly.
-- **Button prompts.** Toggle **Switch button icons** under **Controls** to switch between original PlayStation symbols and Switch-style labels. The selection applies to the game prompts and touch controls the next time you launch the game.
-- **Touch layout.** During gameplay, tap **Touch → Edit layout** to move and resize controls, adjust each button’s opacity, or turn on **Grid** for easier alignment. Tap **Save** to keep the layout.
-- **Touch camera.** Under **Touch → Touch camera**, choose **Screen drag** or **Right stick**. In Screen drag mode, drag an empty part of the screen to move the camera. Adjust the response from **50% to 200%** under **Touch → Screen drag sensitivity**.
-- **Game menu.** Tap **Menu** at the top center or swipe left from the right edge. Choose **Return to launcher** to go back to the main screen. Double-tap **Select** to open the in-game settings hub.
-- 
+Keep your original dump backed up. Do not delete it while an import is running or incomplete.
 
-## Things to focus on later:
+## Features
 
--**EU support
+### USA and PAL support
 
--**Malitek support(Will be focused on once I get a device that runs it
+Separate import paths, game data, cheat lists, and texture-pack sections keep region-specific content separate.
 
--**Better Phone Support(Better touch comtrols and physical controller support)
+### Controls
 
+- Physical controller support.
+- Customizable controller assignments.
+- PlayStation and Switch button presentation.
+- PS2-style touch controls with adjustable layout.
+- Roll shortcut.
+- Improved left touch-stick response and reduced effective deadzone.
 
+### Graphics
 
-## ⚠️ Back up your saves before updating!
+- Selectable rendering resolution, including 1080p.
+- Fixes for missing PAL scenery, colossus eyes, weak-point symbols, and several effects.
+- Optional distant-scenery blur for USA gameplay.
+- Bundled USA HD texture pack with an on/off switch.
 
-**Export:** Return to the launcher → **Backups → Export backup ZIP** → choose a safe location → **Save**. Wait for **Backup exported**.
+**1080p is available, but a stable frame rate is not guaranteed.**
 
-**Restore:** **Backups → Import backup ZIP** → select your backup → **Restore**. Then launch the game and select **Load Game**.
+### HD textures
 
-Install the APK **over Handheld Edition 0.14.4 without uninstalling it** to retain your existing game data and saves.
+The prepared **USA HD pack is included in the APK** and can be enabled or disabled in the texture settings.
 
-##HD texture credits: 
+USA and PAL packs use separate import sections and storage. **PAL HD replacement rendering is not enabled yet:** PAL currently uses original textures.
 
-Sad Origami, with Txori credited for the EU-to-US conversion tool. Thanks to Nomad Colossus and the pack’s other contributors.  
-[Support Sad Origami](https://ko-fi.com/sadorigami)
+Texture changes apply the next time you launch the game. Unmatched textures retain their original appearance.
 
+### Cheats
 
-##Preview release: 
+USA and PAL have separate cheat lists and selections.
 
-Tested around the shrine on AYN Thor. Some graphics issues may remain; other devices and full-game compatibility are still unverified.
+PAL currently includes functional **Infinite Health** and **Infinite Grip** cheats. Availability differs between regions.
 
-## Display and graphics drivers
+### Trophies
 
-Open **Display** in the launcher to choose **Original**, **720p**, or **1080p** output. For widescreen, select **16:9** in both the launcher and the game’s own Options menu. Enable **Fill the entire screen** to remove the bars. Filling a display with a different aspect ratio can stretch the image.
+Local trophy tracking supports USA and PAL, with PlayStation-inspired notifications.
 
-During gameplay, **Touch → Frame limiter** offers the game default and **30**, **45**, or **60 FPS** caps. The limiter controls frame presentation. Use the **game FPS** reading in the HUD when checking for gameplay slowdown.
+Loading an older save can recover eligible colossus-defeat trophies from existing progress. Trophy tracking remains a preview and needs further full-game testing.
 
-The **system driver** is selected by default. The experimental **GPU** tab can import compatible ARM64 Turnip ZIPs for Qualcomm Adreno devices. Driver changes apply the next time you press **Play**.
+**These are local achievements, not PlayStation Network trophies.**
 
-## Tested devices
+### In-app updates
 
-All results in this chart used the **system graphics driver**. FPS values are spot checks from the in-game HUD. The new touch controls were verified on AYN Thor. The other devices were tested on the earlier builds shown below.
+Open **Updates** in the launcher to check this repository’s latest stable release and read its release notes.
 
-| Device | GPU and system driver | Test results | Suggested starting settings |
-| --- | --- | --- | --- |
-| **AYN Thor** | Adreno 740 · Qualcomm `V@0676.53` | Verified short camera swipes on **v0.14.3** and left-stick movement and release in gameplay on **v0.14.4**. Earlier 1080p tests showed **35–52 game FPS** in parts of the courtyard and around **60** in lighter scenes. | **1080p widescreen**. Try **720p** if heavier scenes slow down. |
-| **Retroid Pocket Flip 2** | Adreno 650 · Qualcomm `V@0746.0` | **v0.14.1** reached the intro and mounted the existing memory card. One intro sample showed **60 game FPS**. | **720p widescreen** with the default frame limiter. |
-| **Motorola Edge (2024)** | Adreno 710 · Qualcomm `V@0615.98` | **v0.14.2** reached live gameplay. Two climbing samples at 720p showed **18–22 game FPS**. | **720p widescreen** was tested. The **Performance** preset with a lower internal render scale still needs testing on this phone. |
-| **Moto G 5G (2024)** | Adreno 619 · Qualcomm `V@0530.55` | **v0.14.1** imported the USA ISO and reached gameplay. One traversal sample showed about **18 game FPS** at 720p with the **Performance** preset and **50% internal render scale**. | Start with **Performance** and **50% internal render scale**. **Original** output resolution is another option to try. |
+For newer releases, the updater can download the complete APK and open Android’s installation confirmation. It checks the APK’s package, build number, and signing key before offering installation.
 
-## Saves, backups, and updates
+Android may require you to enable **Allow from this source**. The complete update flow still needs testing with a newer published release.
 
-- **Saving and loading.** Use the game’s original menus to save to and load from the virtual PS2 memory card.
-- **Export or restore a backup.** Open **Backups** in the launcher to export or import a ZIP containing your memory card, game settings, touch layout, and touch camera and rotation preferences. Importing a backup replaces matching files and settings.
-- **Updating.** Install the new APK over your existing **Driver Preview** installation. An in-place update with the same Android package and signing key keeps your imported game and memory-card saves. Use **Backups** before uninstalling or switching editions.
+## Updating from an older version
+
+**Back up your saves first. Do not uninstall your existing app.**
+
+1. Open **Save backups → Export backup ZIP**.
+2. Save the ZIP somewhere outside the app’s storage.
+3. Install the new APK over the existing installation.
+4. Launch the app and load your save.
+
+V16 is packaged to update the public **0.15.8** installation in place. The separate Lab app is a different installation.
+
+To restore a backup, use **Save backups → Import backup ZIP**. Importing replaces matching save and settings files.
 
 ## Known issues
 
-- **Graphical glitches.** Some scenes may show flickering, incorrect lighting, or fog artifacts. Results can vary by device and graphics driver.
-- **MediaTek devices are currently unsupported.** Compatibility and performance have yet to be verified on physical MediaTek hardware.
-- **Screen rotation on AYN Thor.** Selecting the **180° landscape flip** left the tested Thor in standard landscape. Rotation remains experimental on that device.
-- **Custom GPU drivers are experimental.** Turnip tests on Thor encountered crashes or GPU memory pressure. If a custom driver causes trouble, select **Use system driver** in the **GPU** tab and relaunch the game.
+- Frame rates fluctuate at 1080p, especially in demanding scenes.
+- Weaker devices need further optimization.
+- Mali GPU compatibility remains unverified.
+- PAL HD replacement rendering is not implemented.
+- Some graphics, effects, and button prompts may still have issues.
+- Intermittent whistle/audio glitches remain under investigation.
+- Touch controls and mobile usability need further refinement.
+- Full-game compatibility and trophy coverage are still being tested.
 
-## Reporting issues
+If performance is poor, try a lower rendering resolution.
 
-Open a GitHub issue and include your **device model**, **Android version**, **app version**, **graphics driver**, and **display settings**. For a graphics glitch or slowdown, mention the scene and what you were doing. A screenshot or short clip with the game FPS visible helps reproduce the issue.
+## Reporting problems
+
+Open an [issue](https://github.com/GhostScitSMT/Shadow-of-the-Colossus-Android-Port/issues) and include:
+
+- Device model, Android version, and GPU.
+- App version and USA/PAL disc region.
+- Rendering resolution and HD texture setting.
+- Steps to reproduce the problem.
+- A screenshot or short recording, if possible.
+
+Do not upload game ISOs, BIOS files, or other copyrighted game data.
 
 ## Credits
 
-- **GhostScitSMT** for the Android Handheld Edition, launcher, touch controls, and graphics driver integration.
-- **Team Ico and Sony Computer Entertainment** for the original *Shadow of the Colossus*.
-- **HenryKun55 and the Celosia contributors** for the upstream recompilation and port work. [Celosia](https://github.com/HenryKun55/celosia)
-- **ran-j and the PS2Recomp contributors** for the PS2 recompiler and runtime tools. [PS2Recomp](https://github.com/ran-j/PS2Recomp)
-- **LightVelox** for related PC port research credited by Celosia. [sotc-vibe-pc](https://github.com/LightVelox/sotc-vibe-pc)
-- **raylib, ANGLE, libadrenotools, and Mesa contributors** for graphics and driver-loading components.
+- **GhostScitSMT** — Android integration, launcher, controls, and handheld features.
+- **Team Ico / Sony Computer Entertainment** — Original game.
+- **HenryKun55 and Celosia contributors** — Upstream port and renderer work.
+- **ran-j and PS2Recomp contributors** — Recompilation tools and runtime.
+- **Sad Origami** — HD texture pack.
+- **Txori** — EU-to-USA texture conversion tool.
+- **Nomad Colossus and the other contributors named in the included texture-pack credits.**
 
-This is an unofficial fan project. The original game and its assets belong to their respective rights holders. Players supply their own game disc image.
+Original texture-pack credits are preserved. Third-party code and assets remain subject to their respective licenses and permissions.

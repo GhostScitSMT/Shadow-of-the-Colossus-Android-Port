@@ -75,7 +75,6 @@ Local trophy tracking supports USA and PAL, with PlayStation-inspired notificati
 
 Loading an older save can recover eligible colossus-defeat trophies from existing progress. Trophy tracking remains a preview and needs further full-game testing.
 
-**These are local achievements, not PlayStation Network trophies.**
 
 ### In-app updates
 
@@ -107,7 +106,6 @@ To restore a backup, use **Save backups → Import backup ZIP**. Importing repla
 - Some graphics, effects, and button prompts may still have issues.
 - Intermittent whistle/audio glitches remain under investigation.
 - Touch controls and mobile usability need further refinement.
-- Full-game compatibility and trophy coverage are still being tested.
 
 If performance is poor, try a lower rendering resolution.
 

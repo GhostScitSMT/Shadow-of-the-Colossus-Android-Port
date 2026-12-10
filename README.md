@@ -2,8 +2,6 @@
 
 An unofficial Android port of **Shadow of the Colossus**, with USA and PAL support, customizable controls, touch controls, local trophies, and optional USA HD textures.
 
-**Current release: V16 · Preview**
-
 > This project is not affiliated with or endorsed by Sony or Team Ico. You must supply your own supported PS2 game dump. No game ISO is included.
 
 ## Download

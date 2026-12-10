@@ -4,22 +4,7 @@
 
 An unofficial Android port of **Shadow of the Colossus**, with USA and PAL support, customizable controls, touch controls, local trophies, and optional USA and PAL HD textures.
 
-**Current release: 16.2.<sup>5</sup> · Preview**
-
 > This project is not affiliated with or endorsed by Sony or Team Ico. You must supply your own supported PS2 game dump. No game ISO is included.
-
-## What’s new in 16.2.5
-
-- **Custom app icon:** Wander and Agro silhouette replaces the generic play-button icon. The launcher version badge uses a smaller superscript 5.
-
-- **Auto-hiding settings gear:** The top-center gear fades out after 3.5 seconds without touchscreen input. Touch the screen to reveal it again, including when touch controls are disabled.
-- **Touch settings in the cog menu:** Touch visibility, layout, camera, opacity, frame limiter, and rotation options are now together in the in-game Settings cog menu. The separate Touch shortcut has been removed. The launcher also has **Settings → Controls → Touch → Show touch controls**.
-- **Clear On / Off labels:** Launcher switches now show their state, including touch controls and dual-screen mode.
-- **Matching USA and PAL native menus:** Both use **B to choose** and **A to close**. **Return to launcher** works with one press, without a second confirmation. Gameplay controls are unchanged.
-- **PAL HD textures:** PAL now supports a separate optional texture pack, with its own importer and On / Off setting. The prepared pack contains 2,175 replacements and is separate from the APK.
-- **Startup update checks:** The launcher checks for newer stable releases when opened and shows an update prompt once per release. Manual checks remain available.
-
-This update does not establish a performance improvement or guaranteed frame rate.
 
 ## Download
 
@@ -34,7 +19,7 @@ Download **Colossus-Recomp-V16.2.5.apk** from the [Releases page](https://github
   - **PAL:** SCES-53326, version 1.00
 - Enough free storage for the APK, imported game data, and extracted texture pack.
 
-> **Device compatibility warning:** This is an experimental ARM64 Android port, built for 64-bit ARM Android devices and developed and tested primarily on the **AYN Thor with Qualcomm Snapdragon 8 Gen 2**. Device tuning and testing focus on this hardware. Graphics, controls, performance, and dual-screen support may vary on other devices and chipsets; compatibility is not guaranteed. Other devices, including Mali GPU devices, need further testing. Back up your saves before updating.
+Development testing has primarily used the AYN Thor. Performance and compatibility vary by device.
 
 ## Getting started
 
@@ -67,7 +52,8 @@ Separate import paths, game data, cheat lists, and texture-pack sections keep re
 - Fixes for missing PAL scenery, colossus eyes, weak-point symbols, and several effects.
 - Optional distant-scenery blur for USA gameplay.
 - Bundled USA HD texture pack with an on/off switch.
-- Optional separate PAL HD texture pack with its own importer and on/off switch.
+- Optional PAL HD texture pack with a separate importer and on/off switch.
+- Custom Wander and Agro silhouette app icon.
 
 **1080p is available, but a stable frame rate is not guaranteed.**
 
@@ -75,9 +61,9 @@ Separate import paths, game data, cheat lists, and texture-pack sections keep re
 
 The prepared **USA HD pack is included in the APK** and can be enabled or disabled in the texture settings.
 
-USA and PAL packs use separate import sections and storage. **PAL HD replacement rendering is now supported** for SCES-53326 through a separate optional adapter. The prepared PAL pack is not bundled in the APK.
+USA and PAL packs use separate import sections and storage. **Both USA and PAL support HD texture replacements.** The USA pack is included in the APK; the optional PAL pack is imported separately.
 
-To use it, open **Graphics → HD textures → PAL**, select **Import PAL HD pack ZIP**, and enable **Use PAL HD textures**. Relaunch the game after changing the setting. The prepared pack contains 2,175 PNG replacements, up to 4× scale and 1024 pixels. Optional button variants are excluded to retain the native Switch prompts.
+For PAL SCES-53326, open **Graphics → HD textures → PAL**, choose **Import PAL HD pack ZIP**, then enable **Use PAL HD textures**. The prepared PAL pack contains 2,175 replacements.
 
 Texture changes apply the next time you launch the game. Unmatched textures retain their original appearance.
 
@@ -111,7 +97,7 @@ Android may require you to enable **Allow from this source**. The complete updat
 3. Install the new APK over the existing installation.
 4. Launch the app and load your save.
 
-16.2.5 uses the existing public package and signing key to update earlier public installations in place, including **0.15.8**. The separate Lab app is a different installation.
+The current public APK is packaged to update the public **0.15.8** installation in place. The separate Lab app is a different installation.
 
 To restore a backup, use **Save backups → Import backup ZIP**. Importing replaces matching save and settings files.
 
@@ -120,14 +106,12 @@ To restore a backup, use **Save backups → Import backup ZIP**. Importing repla
 - Frame rates fluctuate at 1080p, especially in demanding scenes.
 - Weaker devices need further optimization.
 - Mali GPU compatibility remains unverified.
-- PAL HD textures have been checked in a limited Thor Lab session, not across a complete playthrough. Some textures and effects may still need work.
+- PAL HD textures have been tested in a limited Thor session; full-game coverage remains unverified.
 - Some graphics, effects, and button prompts may still have issues.
 - Intermittent whistle/audio glitches remain under investigation.
 - Touch controls and mobile usability need further refinement.
 
 If performance is poor, try a lower rendering resolution.
-
-PAL HD testing on Thor reported **832 replacement uploads, 124 unmatched uploads, and zero texture-load failures**. Unmatched textures used the originals. These are upload counts, not counts of unique textures. This does not verify every scene, boss, effect, or sustained frame rate.
 
 ## Reporting problems
 
@@ -147,10 +131,8 @@ Do not upload game ISOs, BIOS files, or other copyrighted game data.
 - **Team Ico / Sony Computer Entertainment** — Original game.
 - **HenryKun55 and Celosia contributors** — Upstream port and renderer work.
 - **ran-j and PS2Recomp contributors** — Recompilation tools and runtime.
-- **Sad Origami** — Included USA HD texture pack.
+- **Sad Origami** — HD texture pack.
 - **Txori** — EU-to-USA texture conversion tool.
 - **Nomad Colossus and the other contributors named in the included texture-pack credits.**
-
-The supplied PAL pack folder did not identify its creator; PAL pack authorship remains unconfirmed.
 
 Original texture-pack credits are preserved. Third-party code and assets remain subject to their respective licenses and permissions.
